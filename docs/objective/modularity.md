@@ -49,14 +49,11 @@ where each should deliver value independently of the rest.
 
 ??? note "Prof. Bent Flyvbjerg"
 
-    <div class="grid" markdown>
-
     <figure markdown>
     ![Flyvbjerg](../assets/bent-flyvbjerg.jpg){ width="280" }
     <figcaption>Prof. Bent Flyvbjerg</figcaption>
     </figure>
 
-    <div markdown>
     Professor Bent Flyvbjerg is the Executive Chairman of Oxford Global
     Projects. He has 30+ years of experience as an advisor to government
     and business, including the US, UK, and Chinese governments, Fortune
@@ -67,9 +64,6 @@ where each should deliver value independently of the rest.
     at the IT University of Copenhagen. He has received numerous honors
     and awards for his work on better project management, including a
     knighthood and two Fulbright Scholarships.
-    </div>
-
-    </div>
 
 Flyvbjerg uses Madrid’s subway system as a mere example to illustrate
 the value of this approach. Manuel Melis Maynar was the person
