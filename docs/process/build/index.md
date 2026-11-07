@@ -20,12 +20,12 @@ schema_type: "HowTo"
 
 === "Intro"
 
-    **<!--summary-build-start-->
-    _"Building" an EKG-based use case involves 
+    <!--summary-build-start-->
+    **_"Building" an EKG-based use case involves 
     everything from detailed requirements gathering---structured 
     around the [Use Case Tree](../../concept/use-case-tree.md)---all the way up to delivery of
-    components for your production EKG-platform._
-    <!--summary-build-end-->**
+    components for your production EKG-platform._**
+    <!--summary-build-end-->
  
     !!! info "no-code"
     
