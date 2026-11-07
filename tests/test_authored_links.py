@@ -19,11 +19,12 @@ def test_ontology_diagram_links_have_explicit_tab_destinations() -> None:
     root = Path("docs")
     targets = set()
     for diagram in (root / "diagrams/src").glob("*.puml"):
-        targets.update(re.findall(r"\[\[(/[^\]\s]+#ontology)\]\]", diagram.read_text()))
+        targets.update(re.findall(r"\[\[(/[^\]\s]+#ontology(?:-model)?)\]\]", diagram.read_text()))
     assert targets
     for target in sorted(targets):
-        route = target.removesuffix("#ontology").strip("/")
+        route, anchor = target.split("#", 1)
+        route = route.strip("/")
         page = root / route / "index.md"
         if not page.exists():
             page = root / f"{route}.md"
-        assert 'id="ontology"' in page.read_text(), target
+        assert f'id="{anchor}"' in page.read_text(), target

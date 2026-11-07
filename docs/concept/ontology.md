@@ -215,7 +215,7 @@ supply (Data Products) in the data economy_
 
 === "Ontology"
 
-    <span id="ontology"></span>
+    <span id="ontology-model"></span>
 
     --8<-- "fragment/uctm-diagram-ontology.md"
 
