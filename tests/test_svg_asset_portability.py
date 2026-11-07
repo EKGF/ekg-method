@@ -8,8 +8,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 GEOMETRY = {
-    "dikw-revised.svg": "bf90fc667f645f47df6dc0416c68141f9a480f2ac0e53faa2f275ec98669bd34",
-    "dikw-revised-dark.svg": "154aee4524eabf19bc7fb2d10322f1d4a5eadf3d09bf2fc1a771b1de4fea83fb",
+    "dikw-revised.svg": "fddb1f6aeb7f6feb4cbd9ef8bd1ca30c7b2d20e45d264937941871de890779fe",
+    "dikw-revised-dark.svg": "688c0e39a4a0b8cfac615b783827f0a7073f688d88bc2ca74f472ba1c4809117",
 }
 
 
@@ -24,6 +24,9 @@ class SvgAssetPortability(unittest.TestCase):
                 rows = []
                 labels = 0
                 for element in ET.fromstring(source).iter():
+                    self.assertFalse(
+                        element.tag.endswith("}use"), f"{name}: unresolved SVG instance"
+                    )
                     if element.tag.endswith("}style"):
                         continue
                     if element.tag.endswith("}text") and element.text:
