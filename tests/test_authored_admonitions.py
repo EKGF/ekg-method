@@ -14,3 +14,10 @@ def test_capture_knowledge_result_has_a_title_and_body() -> None:
     assert "By capturing" in callout
     assert "Intelligence" in callout
     assert 'href="strategic-usecases.md#complex-construction-project-quotations"' in callout
+
+
+def test_operate_single_use_case_emphasis_is_portable_markdown() -> None:
+    source = Path("docs/process/run/operate.md").read_text()
+    html = markdown.markdown(source)
+    assert "delivering <strong>one</strong> use" in html
+    assert "^^one^^" not in html
