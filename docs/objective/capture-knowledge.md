@@ -98,12 +98,14 @@ is only as good as the knowledge it is grounded in.
   into structured knowledge linked to evidence, which is then
   instantly validated against the EKG.
 
-!!! success "The Result: A New League of Use Cases" By capturing
-knowledge in an EKG, you move from "Data Management" to "Intelligence
-Management." You enable strategic use cases—like
-[Complex Construction Quotations](strategic-usecases.md#complex-construction-project-quotations)—that
-were previously impossible due to the sheer volume of expert knowledge
-required.
+!!! success "The Result: A New League of Use Cases"
+
+    By capturing
+    knowledge in an EKG, you move from "Data Management" to "Intelligence
+    Management." You enable strategic use cases—like
+    [Complex Construction Quotations](strategic-usecases.md#complex-construction-project-quotations)—that
+    were previously impossible due to the sheer volume of expert knowledge
+    required.
 
 ## Why it Matters Now
 
