@@ -7,7 +7,9 @@ building; the configured documentor retains its outputs and source
 provenance in the graph.
 
 ```sh
-grapharch publication build-site --source . --definitions grapharch-pilot.ttl --project urn:method --target urn:method:site --output-root .grapharch-preview
+grapharch publication build-site --source . --definitions grapharch-
+pilot.ttl --project urn:method --target urn:method:site --output-root
+.grapharch-preview
 python3 -m http.server 8850 --directory .grapharch-preview
 ```
 
@@ -17,3 +19,11 @@ source-owned presentation hints, with the shared EKGF theme. It does
 not maintain a separate copy of its prose for the website. Production
 cutover waits for content, links, navigation, diagrams, search, and
 responsive verification.
+
+The legacy `docs/robots.txt` targets the production Method domain. It
+is
+excluded from the parallel preview. GraphArch owns the generated
+robots
+and sitemap artifacts; production crawl directives still require
+review
+before a deployment cutover.
