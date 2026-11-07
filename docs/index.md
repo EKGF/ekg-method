@@ -15,215 +15,138 @@ schema_type: "WebSite"
 hide:
   - navigation
   - toc
+grapharch:
+  hero: landing
+  feature_sections: [what-the-method-makes-possible, plan-build-run, choose-the-path-that-matches-your-role, explore-the-method]
 ---
 
-<!-- markdownlint-disable MD013 MD033 MD041 -->
+# Use Case Tree Method
 
-<div class="method-home">
-  <section class="method-hero" aria-labelledby="method-home-title">
-    <div class="method-hero__copy">
-      <h1 id="method-home-title">Use Case Tree Method</h1>
-      <p>
-        Turn strategic EKG use cases into reusable, governed,
-        continuously tested semantic components.
-      </p>
-      <div class="method-actions">
-        <a href="concept/use-case-tree/" class="md-button md-button--primary">Explore the Use Case Tree</a>
-        <a href="objective/strategic-usecases/" class="md-button">See strategic use cases</a>
-      </div>
-    </div>
+Turn strategic EKG use cases into reusable, governed, continuously
+tested semantic components.
 
-    <div class="method-hero__visual" aria-label="Use Case Tree Method flow">
-      <div class="method-flow">
-        <div class="method-flow__node method-flow__node--strategy">
-          <span>Strategic Use Case</span>
-          <strong>Client 360, Risk, Compliance</strong>
-        </div>
-        <div class="method-flow__node method-flow__node--tree">
-          <span>Use Case Tree</span>
-          <strong>Scope and sequence</strong>
-        </div>
-        <div class="method-flow__node method-flow__node--package">
-          <span>Semantic Packages</span>
-          <strong>Reusable business capabilities</strong>
-        </div>
-        <div class="method-flow__node method-flow__node--running">
-          <span>Running EKG</span>
-          <strong>Measured, governed, improved</strong>
-        </div>
-      </div>
+[Explore the Use Case Tree](concept/use-case-tree/)
+[See strategic use cases](objective/strategic-usecases/)
 
-      <div class="method-package-grid" aria-label="Semantic package contents">
-        <span>Outcomes</span>
-        <span>Stories</span>
-        <span>Workflows</span>
-        <span>Data Products</span>
-        <span>Ontologies</span>
-        <span>Tests</span>
-      </div>
-    </div>
-  </section>
+## Use Case Tree Method flow
 
-  <section class="method-section method-capabilities" aria-labelledby="capabilities-title">
-    <h2 id="capabilities-title">What the method makes possible</h2>
-    <div class="method-card-grid method-card-grid--four">
-      <article class="method-card">
-        <span class="method-card__mark">K</span>
-        <h3>Lighthouse use cases</h3>
-        <p>
-          Pick the strategic use case that proves EKG value where
-          traditional stacks cannot realistically deliver.
-        </p>
-        <a href="objective/strategic-usecases/">Explore strategic use cases</a>
-      </article>
+1. **Strategic Use Case** — Client 360, Risk, Compliance
 
-      <article class="method-card">
-        <span class="method-card__mark">M</span>
-        <h3>Semantic package manager</h3>
-        <p>
-          Use the Use Case Tree to publish versioned, discoverable
-          packages of business capability.
-        </p>
-        <a href="objective/enable-reuse/">Understand reuse</a>
-      </article>
+2. **Use Case Tree** — Scope and sequence
 
-      <article class="method-card">
-        <span class="method-card__mark">D</span>
-        <h3>Executable knowledge</h3>
-        <p>
-          Capture outcomes, stories, workflows, data products, and
-          ontologies as living enterprise knowledge.
-        </p>
-        <a href="objective/capture-knowledge/">Capture knowledge</a>
-      </article>
+3. **Semantic Packages** — Reusable business capabilities
 
-      <article class="method-card">
-        <span class="method-card__mark">I</span>
-        <h3>Functional health</h3>
-        <p>
-          Turn requirements into continuously tested stories, so the
-          EKG knows whether it still works.
-        </p>
-        <a href="objective/increase-quality/">Increase quality</a>
-      </article>
-    </div>
-  </section>
+4. **Running EKG** — Measured, governed, improved
 
-  <section class="method-section method-journey" aria-labelledby="journey-title">
-    <h2 id="journey-title">Plan → Build → Run</h2>
-    <p>
-      The method turns strategy into running capabilities through one
-      business-owned lifecycle.
-    </p>
+**Semantic package contents:** Outcomes, Stories, Workflows, Data
+Products, Ontologies, Tests.
 
-    <div class="method-phase-grid">
-      <article class="method-phase method-phase--plan">
-        <div class="method-phase__header">
-          <span>01</span>
-          <h3>Plan</h3>
-        </div>
-        <p>
-          Shape vision, discover strategic use cases, assess readiness,
-          train stakeholders, and chart the roadmap.
-        </p>
-        <div class="method-chip-row">
-          <a href="process/plan/envision/">Envision</a>
-          <a href="process/plan/discover/">Discover</a>
-          <a href="process/plan/assess/">Assess</a>
-          <a href="process/plan/train/">Train</a>
-          <a href="process/plan/chart/">Chart</a>
-        </div>
-      </article>
+## What the method makes possible
 
-      <article class="method-phase method-phase--build">
-        <div class="method-phase__header">
-          <span>02</span>
-          <h3>Build</h3>
-        </div>
-        <p>
-          Translate business requirements into executable models, tests,
-          workflows, and reusable components.
-        </p>
-        <div class="method-chip-row">
-          <a href="process/build/allocate/">Allocate</a>
-          <a href="process/build/design/">Design</a>
-          <a href="process/build/implement/">Implement</a>
-          <a href="process/build/test/">Test</a>
-          <a href="process/build/verify/">Verify</a>
-          <a href="process/build/deliver/">Deliver</a>
-        </div>
-      </article>
+### [](urn:grapharch:badge:K) Lighthouse use cases
 
-      <article class="method-phase method-phase--run">
-        <div class="method-phase__header">
-          <span>03</span>
-          <h3>Run</h3>
-        </div>
-        <p>
-          Operate the EKG platform, measure outcomes, monitor functional
-          health, and optimize over time.
-        </p>
-        <div class="method-chip-row">
-          <a href="process/run/deploy/">Deploy</a>
-          <a href="process/run/operate/">Operate</a>
-          <a href="process/run/measure/">Measure</a>
-          <a href="process/run/optimize/">Optimize</a>
-        </div>
-      </article>
-    </div>
-  </section>
+Pick the strategic use case that proves EKG value where traditional
+stacks cannot realistically deliver.
 
-  <section class="method-section method-audiences" aria-labelledby="audience-title">
-    <h2 id="audience-title">Choose the path that matches your role</h2>
-    <div class="method-card-grid method-card-grid--three">
-      <article class="method-path">
-        <h3>Business leaders</h3>
-        <p>
-          Start with strategy, lighthouse use cases, business outcomes,
-          and the roadmap to measurable value.
-        </p>
-        <a href="process/plan/envision/">Start with Envision</a>
-      </article>
+[Explore strategic use cases](objective/strategic-usecases/)
 
-      <article class="method-path">
-        <h3>Product and change teams</h3>
-        <p>
-          Use the tree to manage scope, expectations, reuse
-          opportunities, stakeholders, and delivery sequence.
-        </p>
-        <a href="process/plan/discover/">Start with Discover</a>
-      </article>
+### [](urn:grapharch:badge:M) Semantic package manager
 
-      <article class="method-path">
-        <h3>Data and technology teams</h3>
-        <p>
-          Connect concepts, ontologies, data products, stories,
-          workflows, and tests into executable models.
-        </p>
-        <a href="concept/use-case/">Start with Use Case</a>
-      </article>
-    </div>
-  </section>
+Use the Use Case Tree to publish versioned, discoverable packages of
+business capability.
 
-  <section class="method-section method-explore" aria-labelledby="explore-title">
-    <h2 id="explore-title">Explore the method</h2>
-    <div class="method-link-grid">
-      <a class="method-link-tile" href="objectives/">
-        <span>Objectives</span>
-        <strong>Why the method works</strong>
-      </a>
-      <a class="method-link-tile" href="concept/use-case-tree/">
-        <span>Concepts</span>
-        <strong>The building blocks</strong>
-      </a>
-      <a class="method-link-tile" href="process/">
-        <span>Process</span>
-        <strong>The delivery lifecycle</strong>
-      </a>
-      <a class="method-link-tile" href="article/">
-        <span>Articles</span>
-        <strong>Architecture and adoption</strong>
-      </a>
-    </div>
-  </section>
-</div>
+[Understand reuse](objective/enable-reuse/)
+
+### [](urn:grapharch:badge:D) Executable knowledge
+
+Capture outcomes, stories, workflows, data products, and ontologies as
+living enterprise knowledge.
+
+[Capture knowledge](objective/capture-knowledge/)
+
+### [](urn:grapharch:badge:I) Functional health
+
+Turn requirements into continuously tested stories, so the EKG knows
+whether it still works.
+
+[Increase quality](objective/increase-quality/)
+
+## Plan → Build → Run
+
+The method turns strategy into running capabilities through one
+business-owned lifecycle.
+
+### Plan
+
+Shape vision, discover strategic use cases, assess readiness, train
+stakeholders, and chart the roadmap.
+
+[Envision](process/plan/envision/) [Discover](process/plan/discover/)
+[Assess](process/plan/assess/) [Train](process/plan/train/)
+[Chart](process/plan/chart/)
+
+### Build
+
+Translate business requirements into executable models, tests,
+workflows, and reusable components.
+
+[Allocate](process/build/allocate/) [Design](process/build/design/)
+[Implement](process/build/implement/) [Test](process/build/test/)
+[Verify](process/build/verify/) [Deliver](process/build/deliver/)
+
+### Run
+
+Operate the EKG platform, measure outcomes, monitor functional health,
+and optimize over time.
+
+[Deploy](process/run/deploy/) [Operate](process/run/operate/)
+[Measure](process/run/measure/) [Optimize](process/run/optimize/)
+
+## Choose the path that matches your role
+
+### Business leaders
+
+Start with strategy, lighthouse use cases, business outcomes, and the
+roadmap to measurable value.
+
+[Start with Envision](process/plan/envision/)
+
+### Product and change teams
+
+Use the tree to manage scope, expectations, reuse opportunities,
+stakeholders, and delivery sequence.
+
+[Start with Discover](process/plan/discover/)
+
+### Data and technology teams
+
+Connect concepts, ontologies, data products, stories, workflows, and
+tests into executable models.
+
+[Start with Use Case](concept/use-case/)
+
+## Explore the method
+
+### Objectives
+
+Why the method works
+
+[Objectives](objectives/)
+
+### Concepts
+
+The building blocks
+
+[Concepts](concept/use-case-tree/)
+
+### Process
+
+The delivery lifecycle
+
+[Process](process/)
+
+### Articles
+
+Architecture and adoption
+
+[Articles](article/)

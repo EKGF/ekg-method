@@ -62,3 +62,6 @@ out/
 .pdm-python
 Screenshot*
 .playwright-mcp/
+
+# Local GraphArch review artifacts
+.grapharch-preview/
