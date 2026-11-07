@@ -42,13 +42,13 @@ of truth for what the organization is trying to accomplish.
 ## Business Capability Maps: Good Idea, Poor Execution
 
 Most large organizations have an Enterprise Architecture or Business
-Architecture department that maintains a *business capability map*—a
+Architecture department that maintains a _business capability map_—a
 hierarchical view of what the organization does.
 
 Here's an example of a capability map with applications mapped to it
 (from BiZZdesign):
 
-![Business Capability Map](https://bizzdesign.com/sites/default/files/inline-images/business-capability-map-with-applications.webp)
+![Business Capability Map](../assets/business-capability-map.png)
 
 In theory, these maps align strategy to execution. In practice:
 
@@ -69,7 +69,7 @@ impact on execution.
 ## The Use Case Tree: Capability Map That Executes
 
 The [Use Case Tree](../concept/use-case-tree.md) takes the business
-capability map concept and makes it *executable*.
+capability map concept and makes it _executable_.
 
 At the highest levels, the Use Case Tree looks identical to a capability
 map—the same hierarchical structure of what the organization does. But
@@ -85,7 +85,7 @@ it goes further:
   reflect it
 
 This is the next level: a capability map that doesn't just describe what
-the organization does, but actually *drives* what the organization does.
+the organization does, but actually _drives_ what the organization does.
 
 ## From Politics to Progress
 
