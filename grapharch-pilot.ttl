@@ -27,3 +27,7 @@
 <urn:method:site> a ga:Target; ga:scope <urn:method:scope>; ga:profile <urn:method:profile>; ga:renderer "website"; ga:destination "method" .
 <urn:method:scope> a ga:Scope .
 <urn:method:profile> a ga:Profile; ga:style "ekgf"; ga:layout "documentation" .
+
+# The original shared dictionary supplies semantic abbreviations to every output.
+<urn:method> ga:collector <urn:method:abbreviations> .
+<urn:method:abbreviations> a ga:Collector; ga:kind "abbreviation-file"; ga:source "abbreviations.md" .
