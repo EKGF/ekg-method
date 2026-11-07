@@ -166,7 +166,7 @@ vs *Closed World*
   [*Continuous
   Deployment*](https://www.atlassian.com/continuous-delivery/principles/continuous-integration-vs-delivery-vs-deployment),
   [*Infrastructure as Code
-  (IaC)*](`https://en.wikipedia.org/wiki/Infrastructure_as_code`)
+  (IaC)*](https://en.wikipedia.org/wiki/Infrastructure_as_code)
 - Agile and how this applies to one single EKG serving many agendas
 and how company culture and current practices may prohibit innovation
 - *Composability*, [*Composable
