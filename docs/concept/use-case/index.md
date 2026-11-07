@@ -635,6 +635,8 @@ business outcomes within the Use Case Tree_
 
 === "Ontology"
 
+    <span id="ontology"></span>
+
     --8<-- "fragment/uctm-diagram-use-case.md"
 
     ## Facts

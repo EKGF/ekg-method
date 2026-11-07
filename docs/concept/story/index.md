@@ -43,6 +43,8 @@ of a Use Case and the Outcome it contributes to_
 
 === "Ontology"
 
+    <span id="ontology"></span>
+
     --8<-- "fragment/uctm-diagram-story.md"
 
     ## Facts
