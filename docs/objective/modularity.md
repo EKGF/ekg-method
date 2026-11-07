@@ -52,7 +52,7 @@ where each should deliver value independently of the rest.
     <div class="grid" markdown>
 
     <figure markdown>
-    ![Flyvbjerg](https://import.cdn.thinkific.com/404006/Dmb5k6KSpSaiPFXWwe0w_9E5A6165-027A-4B0D-A42B-FA265097E3F6%20-%20bent.jpg){ width="280" }
+    ![Flyvbjerg](../assets/bent-flyvbjerg.jpg){ width="280" }
     <figcaption>Prof. Bent Flyvbjerg</figcaption>
     </figure>
 
