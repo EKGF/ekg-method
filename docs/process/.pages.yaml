@@ -1,6 +1,8 @@
 title: Process
 nav:
   - index.md
+  - Steps: steps.md
+  - Diagram: diagram.md
   - plan
   - build
   - run
