@@ -3,8 +3,6 @@ title: >-
   I: Increase Quality - Comprehensive Testing Methodology
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 date_published: "2022-01-01"
 letter_prefix: "I"
 description: >-

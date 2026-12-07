@@ -5,8 +5,6 @@ authors:
   - Jacobus Geluk
 date: 2021-01-01
 some_url: https://method.ekgf.org/process/plan/
-hide:
-  - toc
   - navigation
 description: >-
   Think big, start small, rinse, repeat, accelerate. Learn the Plan phase of

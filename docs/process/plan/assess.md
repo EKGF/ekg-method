@@ -1,8 +1,6 @@
 ---
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 description: >-
   Assess your organization's maturity in non-functional requirements
   using the EKG Maturity Model. Learn how to evaluate readiness and

@@ -3,8 +3,6 @@ title: >-
   M: Enable Reuse - Knowledge Reuse Across Enterprise
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 date_published: "2022-01-01"
 letter_prefix: "M"
 description: >-

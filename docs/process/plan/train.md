@@ -1,8 +1,6 @@
 ---
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 description: >-
   Get everyone involved up to speed with EKG fundamentals, new paradigms, and
   semantic technology. Learn how to train stakeholders, architects, and

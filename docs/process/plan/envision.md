@@ -1,8 +1,6 @@
 ---
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 description: >-
   Create a vision for the EKG that is shared by all key-stakeholders. Learn
   how to establish a long-term integrated business, data, and technology

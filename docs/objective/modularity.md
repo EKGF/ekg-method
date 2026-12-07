@@ -8,8 +8,6 @@ date: 2022-05-01
 date_published: "2022-05-01"
 letter_prefix: "L"
 some_url: https://method.ekgf.org/objective/modularity/
-hide:
-  - toc
 description: >-
   Learn how to build with modular, reusable components instead of
   monolithic systems. Discover how the Use Case Tree Method enables

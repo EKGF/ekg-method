@@ -1,8 +1,6 @@
 ---
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 description: >-
   Craft a proper business case, manage expectations, and define what success
   means. Learn how to chart a solid plan with stakeholder support and clear

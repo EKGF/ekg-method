@@ -1,8 +1,6 @@
 ---
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 description: >-
   Discover all use cases in the given scope and create a Use Case Tree
   that shows a viable pathway towards strategic goals. Learn how to

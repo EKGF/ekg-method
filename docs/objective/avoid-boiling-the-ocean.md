@@ -3,8 +3,6 @@ title: >-
   G: Avoid Boiling the Ocean - Prevent Scope Creep
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 date_published: "2022-01-01"
 letter_prefix: "G"
 description: >-

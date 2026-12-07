@@ -1,8 +1,6 @@
 ---
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 description: >-
   Add test scenarios and deliver full coverage based on real business scenarios.
   Learn how to ensure quality through comprehensive testing in the Use Case

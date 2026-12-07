@@ -3,8 +3,6 @@ title: >-
   J: Align with Business Strategy - Strategic Alignment
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 date_published: "2022-01-01"
 letter_prefix: "J"
 description: >-

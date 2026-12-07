@@ -3,8 +3,6 @@ title: >-
   H: Avoid Disruption - Incremental Change Management
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 date_published: "2022-01-01"
 letter_prefix: "H"
 description: >-

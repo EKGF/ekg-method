@@ -3,8 +3,6 @@ title: >-
   B: Composable Business - Modular Architecture with Knowledge Graphs
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 date_published: "2022-01-01"
 letter_prefix: "B"
 description: >-
