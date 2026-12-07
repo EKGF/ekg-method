@@ -1,5 +1,6 @@
 """The Process chapter publishes its two views as ordinary documentation pages."""
 from pathlib import Path
+from xml.etree.ElementTree import parse
 
 PROCESS = Path(__file__).resolve().parents[1] / "docs/process"
 
@@ -22,4 +23,13 @@ def test_process_landing_and_views_use_page_links():
     assert all('=== "' not in page for page in (landing, steps, diagram))
     assert all("  - navigation" not in page for page in (landing, steps, diagram))
     assert all(f"]({phase}/index.md)" in steps for phase in ("plan", "build", "run"))
-    assert "uctm-process.svg#darkable" in diagram
+    assert "../diagrams/fletcher/process-flow.svg#darkable" in diagram
+
+
+def test_process_diagram_variants_share_a_canvas():
+    fletcher = PROCESS.parent / "diagrams/fletcher"
+    light = parse(fletcher / "process-flow.svg").getroot()
+    dark = parse(fletcher / "process-flow_dark.svg").getroot()
+    assert light.attrib["viewBox"] == dark.attrib["viewBox"]
+    assert light.attrib["viewBox"].startswith("0 0 ")
+    assert all("data-diagram-type" not in image.attrib for image in (light, dark))
