@@ -3,8 +3,6 @@ title: >-
   F: Manage Expectations - Strategic Roadmap Planning
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 date_published: "2022-01-01"
 letter_prefix: "F"
 description: >-

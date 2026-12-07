@@ -1,8 +1,6 @@
 ---
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 description: >-
   Measure technical and business performance, availability, vulnerability,
   quality, and business outcomes. Learn how to monitor and measure EKG Platform

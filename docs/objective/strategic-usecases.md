@@ -3,8 +3,6 @@ title: >-
   K: Deliver Strategic Use Cases - Unique Business Capabilities
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 date_published: "2022-01-01"
 letter_prefix: "K"
 description: >-

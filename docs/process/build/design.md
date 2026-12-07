@@ -1,8 +1,6 @@
 ---
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 description: >-
   Design the EKG Platform architecture and use case specifications. Learn how
   to architect both the technical platform and business-focused use case

@@ -3,8 +3,6 @@ title: >-
   D: Capture Knowledge - Enterprise Knowledge Mapping
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 date_published: "2022-01-01"
 letter_prefix: "D"
 description: >-

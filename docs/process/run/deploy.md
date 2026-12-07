@@ -1,8 +1,6 @@
 ---
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 description: >-
   Fully automated deployments as Infrastructure-as-Code using Continuous
   Deployment principles. Learn how to deploy the EKG Platform to production

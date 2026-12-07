@@ -1,8 +1,6 @@
 ---
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 description: >-
   Operating production-level, distributed and federated EKG Platform that
   serves different use cases across the enterprise, guaranteeing business

@@ -3,8 +3,6 @@ title: >-
   C: Know What the Business Wants - Capture Business Requirements
 authors:
   - Jacobus Geluk
-hide:
-  - toc
 date_published: "2022-01-01"
 letter_prefix: "C"
 description: >-
