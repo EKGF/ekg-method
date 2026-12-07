@@ -63,5 +63,7 @@ out/
 Screenshot*
 .playwright-mcp/
 
-# Local GraphArch review artifacts
-.grapharch-preview/
+# GraphArch build output
+/output/
+
+__pycache__/

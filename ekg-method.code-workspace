@@ -20,19 +20,9 @@
     },
     {
       "path": "../agnos-website"
-    },
-    {
-      "path": "../mkdocs-material-ekgf"
     }
   ],
   "settings": {
-    "yaml.schemas": {
-      "https://squidfunk.github.io/mkdocs-material/schema.json": "mkdocs.yml"
-    },
-    "yaml.customTags": [
-      "!ENV scalar",
-      "!relative scalar"
-    ],
     "editor.formatOnSave": false,
     "editor.rulers": [
       70
