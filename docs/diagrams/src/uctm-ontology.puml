@@ -3,7 +3,7 @@
 top to bottom direction
 hide members
 
-class "Ontology" as Ontology [[/concept/ontology/#ontology]]
+class "Ontology" as Ontology [[/concept/ontology/#ontology-model]]
 class "Class" as Class
 class "Property" as Property
 class "ObjectProperty" as ObjectProperty

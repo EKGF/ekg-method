@@ -287,6 +287,8 @@ or technical manifestations_
 
 === "Ontology"
 
+    <span id="ontology"></span>
+
     --8<-- "fragment/uctm-diagram-concept.md"
 
     ## Facts

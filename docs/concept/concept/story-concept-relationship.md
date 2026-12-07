@@ -53,6 +53,8 @@ or dependent)_
 
 === "Ontology"
 
+    <span id="ontology"></span>
+
     --8<-- "fragment/uctm-diagram-story-concept-relationship.md"
 
     ## Facts

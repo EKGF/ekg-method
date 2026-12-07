@@ -62,10 +62,10 @@ The result:
 
 Most semantic technology initiatives have been data-driven—integration
 specialists and ontology engineers delivering powerful data harmonization.
-Useful, but it rarely transforms how the enterprise actually *works*.
+Useful, but it rarely transforms how the enterprise actually _works_.
 
 The **Use Case Tree Method** shifts the paradigm. Reuse isn't a data
-exercise. It's the foundation for *application composition*. Not just
+exercise. It's the foundation for _application composition_. Not just
 triples and ontologies—**behavior** itself, expressed as Stories and
 Workflows.
 
@@ -113,10 +113,10 @@ of executable, reusable knowledge.
 ![DIKW Model Revised – Path to Executable Knowledge](../assets/dikw-revised.svg){.only-light}
 ![DIKW Model Revised – Path to Executable Knowledge](../assets/dikw-revised-dark.svg){.only-dark}
 
-<sub>Traditional DIKW ends at understanding. The Use Case Tree Method
+_Traditional DIKW ends at understanding. The Use Case Tree Method
 continues by modelling behaviour, packaging it as reusable use cases,
 and feeding it back into a composable enterprise — closing the loop
-between data, knowledge, and operational wisdom.</sub>
+between data, knowledge, and operational wisdom._
 
 ## The Role of the Use Case Tree (UCT)
 

@@ -1,62 +1,101 @@
-name: Build Website
+name: docs
 
 on:
   push:
-    branches:
-    - main
+    branches: [main]
   pull_request:
   workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: method-pages-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Pin the PDF title and navigation fixes until they ship in a release.
+  GRAPHARCH_REVISION: 587def68048e64af9701729e188519269cbe1df7
 
 jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      -
-        name: Set up Git repository
+      - name: Check out Method
         uses: actions/checkout@v7
         with:
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           fetch-depth: 0
-      -
-        name: Install system dependencies
-        run: |
-          sudo apt-get update
-          sudo apt-get install -y \
-            libcairo2-dev \
-            libpango1.0-dev \
-            libfreetype6-dev \
-            libffi-dev \
-            libjpeg-dev \
-            libpng-dev \
-            zlib1g-dev \
-            graphviz \
-            libgraphviz-dev
-      -
-        name: Install Python
-        uses: actions/setup-python@v7
+          path: method
+          persist-credentials: false
+
+      - name: Check out the pinned GraphArch generator
+        uses: actions/checkout@v7
         with:
-          python-version: '3.14'
-      -
-        name: Install uv
-        uses: astral-sh/setup-uv@v7
+          repository: EKGF/grapharch
+          ref: ${{ env.GRAPHARCH_REVISION }}
+          path: grapharch-tool
+          persist-credentials: false
+
+      - name: Set up Rust
+        uses: actions-rust-lang/setup-rust-toolchain@v2
         with:
-          enable-cache: true
-          cache-dependency-glob: "uv.lock"
-      -
-        name: Install all MkDocs dependencies
-        run: make --environment-overrides docs-install-github-actions
-      -
-        name: Install Playwright browsers
-        run: uv run playwright install chromium --with-deps
-      -
-        name: Build Site
-        # Build runs on all branches and PRs to validate changes
-        # run 'docs-build' twice because 'gen_files' doesn't let MkDocs
-        # pick up on the generated files in the first run
+          rust-src-dir: grapharch-tool
+
+      - name: Install native compiler dependencies
+        run: sudo apt-get update && sudo apt-get install -y clang libclang-dev pkg-config libssl-dev poppler-utils
+
+      - name: Set up PlantUML
+        uses: ./grapharch-tool/.github/actions/setup-plantuml
+
+      - name: Build GraphArch
+        working-directory: grapharch-tool
+        run: cargo build --locked --release --bin grapharch
+
+      - name: Generate the Method site and PDF
+        working-directory: method
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: make docs-build GRAPHARCH=../grapharch-tool/target/release/grapharch
+
+      - name: Verify the site layout and package the custom domain
+        working-directory: method
         run: |
-          make --environment-overrides docs-build
-          make --environment-overrides docs-build
-      -
-        name: Deploy Site
-        # Deploy only runs on main branch after successful build
-        if: ${{ github.ref == 'refs/heads/main' }}
-        run: make --environment-overrides docs-deploy
+          site=output/grapharch/method
+          test -f "$site/index.html" &&
+          test -f "$site/process/index.html" &&
+          test -f "$site/process/steps/index.html" &&
+          test -f "$site/objectives/index.html" &&
+          test -f "$site/sitemap.xml" &&
+          grep -F 'data-image-scheme="light"' "$site/process/diagram/index.html" >/dev/null &&
+          grep -F 'data-image-scheme="dark"' "$site/process/diagram/index.html" >/dev/null &&
+          grep -F 'use cases into reusable' "$site/index.html" >/dev/null &&
+          grep -F '../objective/interoperability/' "$site/objectives/index.html" >/dev/null &&
+          test -f "$site/objective/interoperability/index.html" &&
+          test -f "$site/repository/index.html" &&
+          test ! -e "$site/code" &&
+          pdf=$(find "$site" -maxdepth 1 -name '*ekg-method*.pdf') &&
+          pdftotext -f 1 -l 1 "$pdf" cover.txt &&
+          grep -Fx 'Use Case Tree Method' cover.txt &&
+          cp CNAME "$site/CNAME" &&
+          cp docs/robots.txt "$site/robots.txt"
+
+      - name: Retain the site for review and deployment
+        uses: actions/upload-pages-artifact@v5
+        with:
+          path: method/output/grapharch/method
+
+  deploy:
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    steps:
+      - name: Deploy Method
+        id: pages
+        uses: actions/deploy-pages@v5

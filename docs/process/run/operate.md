@@ -34,7 +34,7 @@ different use cases across the enterprise where stakeholders do not
 necessarily even know each other—let alone have their priorities
 aligned—is not something that most organizations are used to.
 There are obviously some parallels with existing "horizontal" services
-but those services are usually all focussed on delivering ^^one^^ use
+but those services are usually all focussed on delivering **one** use
 case, not many.
 
 It requires new operating models and enhanced capability.

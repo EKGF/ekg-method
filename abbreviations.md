@@ -1,4 +1,4 @@
-[//]: # (this file is not placed in the ./docs directory to avoid MkDocs warnings)
+<!-- markdownlint-disable MD041 MD013 -->
 *[ERP]: Enterprise Resource Planning
 *[HTML]: Hyper Text Markup Language, a W3C standard
 *[W3C]: World Wide Web Consortium

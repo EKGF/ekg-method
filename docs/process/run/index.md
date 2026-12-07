@@ -17,16 +17,16 @@ schema_type: "HowTo"
 
 === "Intro"
 
-    ***<!--summary-run-start-->
-    Running one EKG platform with use cases that have to serve many completely different
+    <!--summary-run-start-->
+    ***Running one EKG platform with use cases that have to serve many completely different
     type of stakeholders across the firm, all using reusable data from many sources, 
     is no small feat and for many organizations the first time that such a platform 
     enters the organization the bar is likely to be raised in many ways for all people 
     that are involved in delivering, operating and optimizing that platform with all its 
     use cases (even though many organizations obviously already run systems that are 
     used enterprise wide, in most cases those systems only serve ^^one^^ particular slice 
-    of functionality, not many).
-    <!--summary-run-end-->***
+    of functionality, not many).***
+    <!--summary-run-end-->
     
     Once the [EKG Platform](../../article/ekg-platform.md) has been [deployed](deploy.md) in 
     production, it needs to be supported and maintained. 

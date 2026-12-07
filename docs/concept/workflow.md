@@ -322,6 +322,8 @@ Stories within a Use Case to achieve desired business Outcomes_
 
 === "Ontology"
 
+    <span id="ontology"></span>
+
     --8<-- "fragment/uctm-diagram-workflow.md"
 
     ## Facts

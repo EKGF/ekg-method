@@ -62,3 +62,8 @@ out/
 .pdm-python
 Screenshot*
 .playwright-mcp/
+
+# GraphArch build output
+/output/
+
+__pycache__/

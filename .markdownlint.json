@@ -2,12 +2,19 @@
   "MD013": {
     "line_length": 70,
     "heading_line_length": 70,
-    "code_block_line_length": 9999
+    "code_block_line_length": 9999,
+    "tables": false
   },
   "MD025": {
     "front_matter_title": ""
   },
   "MD033": {
-    "allowed_elements": ["figure", "object", "br", "sup", "sub"]
+    "allowed_elements": [
+      "figure",
+      "object",
+      "br",
+      "sup",
+      "sub"
+    ]
   }
 }
