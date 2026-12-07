@@ -1,7 +1,6 @@
 ---
 hide:
   - toc
-  - navigation
 description: >-
   The Use Case Tree Method process: Plan (strategy & scope), Build
   (executable models), and Run (operate & optimize). Learn the
@@ -18,80 +17,8 @@ schema_type: "WebPage"
 
 # Process
 
-=== "Steps"
+The Use Case Tree Method has three phases: [Plan](plan/index.md),
+[Build](build/index.md), and [Run](run/index.md).
 
-    <div class="grid cards process-cards" markdown>
-
-    - <div class="process-card-header process-card-plan">
-          :material-compass:{ .lg }
-          <div class="process-card-title">
-            __[Plan](plan/index.md)__
-            <span class="process-card-subtitle">Strategy & Scope</span>
-          </div>
-      </div>
-
-        Strategic vision, stakeholder alignment, and the
-        [Use Case Tree](../concept/use-case-tree.md).
-        Essential at the start, repeatable at any level---even for
-        individual use cases.
-
-        -----
-
-        - [Envision](./plan/envision.md)
-        - [Discover](./plan/discover.md)
-        - [Assess](./plan/assess.md)
-        - [Train](./plan/train.md)
-        - [Chart](./plan/chart.md)
-
-        [:octicons-arrow-right-24: Learn more](plan/index.md)
-
-    - <div class="process-card-header process-card-build">
-          :material-tools:{ .lg }
-          <div class="process-card-title">
-            __[Build](build/index.md)__
-            <span class="process-card-subtitle">Executable Models</span>
-          </div>
-      </div>
-
-        Capture [Stories](../concept/story/index.md), [Workflows](../concept/workflow.md), and [Concepts](../concept/concept/index.md).
-        Specify executable behavior as semantic models---mostly no-code---for reusable components.
-
-        -----
-
-        - [Allocate](./build/allocate.md)
-        - [Design](./build/design.md)
-        - [Implement](./build/implement.md)
-        - [Test](./build/test.md)
-        - [Verify](./build/verify.md)
-        - [Deliver](./build/deliver.md)
-
-        [:octicons-arrow-right-24: Learn more](build/index.md)
-
-    - <div class="process-card-header process-card-run">
-          :material-rocket-launch:{ .lg }
-          <div class="process-card-title">
-            __[Run](run/index.md)__
-            <span class="process-card-subtitle">Operate & Optimize</span>
-          </div>
-      </div>
-
-        Deploy, operate, and optimize the [EKG Platform](../article/ekg-platform.md).
-        Measure [Outcomes](../concept/outcome/index.md), monitor [Workflows](../concept/workflow.md),
-        serve multiple use cases across the enterprise.
-
-        -----
-
-        - [Deploy](./run/deploy.md)
-        - [Operate](./run/operate.md)
-        - [Measure](./run/measure.md)
-        - [Optimize](./run/optimize.md)
-
-        [:octicons-arrow-right-24: Learn more](run/index.md)
-
-    </div>
-
-=== "Diagram"
-
-    <figure markdown>
-        <object data="../diagrams/out/uctm-process.svg#darkable" type="image/svg+xml"></object>
-    </figure>
+- [Steps](steps.md) describes each phase and links to its activities.
+- [Diagram](diagram.md) shows the phases and how they connect.
