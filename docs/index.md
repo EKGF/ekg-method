@@ -36,16 +36,15 @@ tested semantic components.
 ## Use Case Tree Method flow
 
 ![Strategic use cases lead to a Use Case Tree,
-semantic packages, and a running EKG.][flow-light]{.only-light}
+semantic packages, and a running EKG. Packages contain outcomes,
+stories, workflows, data products, ontologies, and tests.][flow-light]{.only-light}
 
 ![Strategic use cases lead to a Use Case Tree,
-semantic packages, and a running EKG.][flow-dark]{.only-dark}
+semantic packages, and a running EKG. Packages contain outcomes,
+stories, workflows, data products, ontologies, and tests.][flow-dark]{.only-dark}
 
 [flow-light]: diagrams/fletcher/method-home-flow.svg
 [flow-dark]: diagrams/fletcher/method-home-flow-dark.svg
-
-**Semantic package contents:** Outcomes, Stories, Workflows, Data
-Products, Ontologies, Tests.
 
 ## What the method makes possible
 
