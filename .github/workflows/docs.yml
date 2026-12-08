@@ -14,8 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Keep the existing generator baseline with the inline SVG link fix.
-  GRAPHARCH_REVISION: 5ff470184f050dedf99593f04fa5916930c0e132
+  # Includes centered feature sections and canonical UML tab links.
+  GRAPHARCH_REVISION: 78938c986f68ba9b2fe21353075546e263686139
 
 jobs:
   build:
