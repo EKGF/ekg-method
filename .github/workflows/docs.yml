@@ -14,8 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Pin the PDF title and navigation fixes until they ship in a release.
-  GRAPHARCH_REVISION: 587def68048e64af9701729e188519269cbe1df7
+  # Pin the inline SVG link fix until they ship in a release.
+  GRAPHARCH_REVISION: 4469113e7095900210a31ed53211c6859e504657
 
 jobs:
   build:
@@ -74,6 +74,7 @@ jobs:
           grep -E '<img alt="Strategic use cases lead to[^>]*data-image-scheme="dark"' "$site/index.html" >/dev/null &&
           grep -F '../objective/interoperability/' "$site/objectives/index.html" >/dev/null &&
           test -f "$site/objective/interoperability/index.html" &&
+          grep -F 'xlink:href="../../concept/use-case/#ontology"' "$site/concept/concept/index.html" >/dev/null &&
           test -f "$site/repository/index.html" &&
           test ! -e "$site/code" &&
           pdf=$(find "$site" -maxdepth 1 -name '*ekg-method*.pdf') &&
