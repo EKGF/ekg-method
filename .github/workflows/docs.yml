@@ -14,8 +14,8 @@ concurrency:
   cancel-in-progress: true
 
 env:
-  # Pin the inline SVG link fix until they ship in a release.
-  GRAPHARCH_REVISION: 4469113e7095900210a31ed53211c6859e504657
+  # Keep the existing generator baseline with the inline SVG link fix.
+  GRAPHARCH_REVISION: 5ff470184f050dedf99593f04fa5916930c0e132
 
 jobs:
   build:
