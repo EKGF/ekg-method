@@ -30,13 +30,14 @@ tested semantic components.
 
 ## Use Case Tree Method flow
 
-1. **Strategic Use Case** — Client 360, Risk, Compliance
+![Strategic use cases lead to a Use Case Tree,
+semantic packages, and a running EKG.][flow-light]{.only-light}
 
-2. **Use Case Tree** — Scope and sequence
+![Strategic use cases lead to a Use Case Tree,
+semantic packages, and a running EKG.][flow-dark]{.only-dark}
 
-3. **Semantic Packages** — Reusable business capabilities
-
-4. **Running EKG** — Measured, governed, improved
+[flow-light]: diagrams/fletcher/method-home-flow.svg
+[flow-dark]: diagrams/fletcher/method-home-flow-dark.svg
 
 **Semantic package contents:** Outcomes, Stories, Workflows, Data
 Products, Ontologies, Tests.

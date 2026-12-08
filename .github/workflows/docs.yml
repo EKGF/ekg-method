@@ -70,6 +70,8 @@ jobs:
           grep -F 'data-image-scheme="light"' "$site/process/diagram/index.html" >/dev/null &&
           grep -F 'data-image-scheme="dark"' "$site/process/diagram/index.html" >/dev/null &&
           grep -F 'use cases into reusable' "$site/index.html" >/dev/null &&
+          grep -E '<img alt="Strategic use cases lead to[^>]*data-image-scheme="light"' "$site/index.html" >/dev/null &&
+          grep -E '<img alt="Strategic use cases lead to[^>]*data-image-scheme="dark"' "$site/index.html" >/dev/null &&
           grep -F '../objective/interoperability/' "$site/objectives/index.html" >/dev/null &&
           test -f "$site/objective/interoperability/index.html" &&
           test -f "$site/repository/index.html" &&
