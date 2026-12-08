@@ -56,7 +56,21 @@ jobs:
         working-directory: method
         env:
           GITHUB_TOKEN: ${{ github.token }}
-        run: make docs-build GRAPHARCH=../grapharch-tool/target/release/grapharch
+        run: |
+          policy="$RUNNER_TEMP/grapharch-repository-profiles.toml"
+          if ! cat > "$policy" <<'TOML'
+          [profiles."EKGF/public"]
+          owner = "EKGF"
+          fork = false
+
+          [profiles."EKGF/public".settings]
+          has_issues = true
+          TOML
+          then
+            exit 1
+          fi
+          GRAPHARCH_REPOSITORY_PROFILES="$policy" \
+            make docs-build GRAPHARCH=../grapharch-tool/target/release/grapharch
 
       - name: Verify the site layout and package the custom domain
         working-directory: method
