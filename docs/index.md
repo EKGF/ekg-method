@@ -17,7 +17,12 @@ hide:
   - toc
 grapharch:
   hero: landing
-  feature_sections: [what-the-method-makes-possible, plan-build-run, choose-the-path-that-matches-your-role, explore-the-method]
+  feature_sections:
+    - use-case-tree-method-flow
+    - what-the-method-makes-possible
+    - plan-build-run
+    - choose-the-path-that-matches-your-role
+    - explore-the-method
 ---
 
 # Use Case Tree Method
