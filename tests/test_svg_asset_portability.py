@@ -48,3 +48,10 @@ class SvgAssetPortability(unittest.TestCase):
                     ).hexdigest(),
                     expected,
                 )
+
+    def test_home_flow_keeps_the_original_two_row_panel_in_both_themes(self):
+        for name in ("method-home-flow.svg", "method-home-flow-dark.svg"):
+            with self.subTest(name=name):
+                image = ET.parse(ROOT / "docs/diagrams/fletcher" / name).getroot()
+                _, _, width, height = map(float, image.attrib["viewBox"].split())
+                self.assertGreater(height / width, 0.5, "expected the two-row flow panel")
